@@ -21,23 +21,23 @@ The key automatically changes between pregame, live, final, delayed/postponed, o
 ## Supported sports
 
 ### Baseball
-MLB Baseball
-NCAA Baseball
+- MLB Baseball
+- NCAA Baseball
 ### Football
-NFL Football
-UFL Football
-NCAA Football
+- NFL Football
+- UFL Football
+- NCAA Football
 ### Basketball
-NBA Basketball
-WNBA Basketball
-NCAA Basketball
+- NBA Basketball
+- WNBA Basketball
+- NCAA Basketball
 ### Hockey
-NHL Hockey
+- NHL Hockey
 ### Soccer
-MLS Soccer
-UEFA Champions League Soccer
-Premier League Soccer
-LALIGA Soccer
+- MLS Soccer
+- UEFA Champions League Soccer
+- Premier League Soccer
+- LALIGA Soccer
 
 ## Key behavior
 
