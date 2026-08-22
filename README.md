@@ -77,8 +77,6 @@ Each Sports Scores key has a small set of settings:
 - **Pregame / idle refresh** — polling interval outside active play.
 - **Team logo opacity** — controls the background watermark strength.
 
-The three text-size controls were intentionally removed. The renderer starts with maximum sizes of **60 px / 120 px / 60 px** for the top, center, and bottom lines and automatically shrinks text only when needed to remain inside the key boundary.
-
 ### College sports
 
 Selecting an NCAA sport adds a conditional **Conference** dropdown:
@@ -131,16 +129,6 @@ Team catalogs for competitions with changing membership — especially soccer an
 - Linux / Flatpak installation of StreamController
 - Internet access for scores, schedules, team catalogs, and non-MLB logos
 
-### Install directly from StreamController
-
-Before the plugin is accepted into the official Store, it can be tested as a custom plugin using:
-
-```text
-https://github.com/Mattdubs9699/SportsScores
-```
-
-This repository follows StreamController's direct-install layout: `main.py`, `manifest.json`, `attribution.json`, and `actions.json` are at the repository root.
-
 ### Install from a release ZIP
 
 Download the latest release ZIP, then run:
@@ -167,35 +155,6 @@ The default Flatpak plugin destination is:
 
 If StreamController is configured with a custom data path, the installer attempts to use that path automatically.
 
-## Updating
-
-Install a newer release using the same process. The installer replaces the existing Sports Scores plugin files while keeping StreamController's normal saved action settings intact when the plugin identity is unchanged.
-
-The current public plugin ID is:
-
-```text
-com_mattdubs9699_SportsScores
-```
-
-Older pre-publication builds used `com_mattw_MLBScores`. The installer removes that obsolete development plugin directory to avoid duplicate entries.
-
-## Project layout
-
-StreamController requires several plugin entry/metadata files at the repository root, so those are intentionally kept there while the implementation remains organized in subfolders:
-
-```text
-main.py           StreamController plugin entry point
-manifest.json     StreamController Store metadata
-attribution.json  Third-party asset attribution
-actions.json      Action metadata/schema
-plugin/           Python implementation and actions
-assets/           bundled artwork and MLB team logos
-store/            StreamController Store thumbnail
-docs/             README screenshots and documentation assets
-```
-
-Development-only test files are intentionally omitted from release ZIPs. `install.sh` preserves this same Store-compatible runtime layout for manual installs.
-
 ## Repository
 
 **Author / maintainer:** [Mattdubs9699](https://github.com/Mattdubs9699)  
@@ -212,10 +171,3 @@ Team names, logos, trademarks, and other marks belong to their respective owners
 ## License
 
 See [`LICENSE`](LICENSE) for the project's license terms.
-
-
-## StreamController Store submission
-
-Sports Scores is structured for direct installation from its GitHub repository. The Store-facing entry files (`main.py`, `manifest.json`, `attribution.json`, and `actions.json`) intentionally remain at the repository root, while the implementation modules live under `plugin/`.
-
-The official StreamController Store pins plugin entries to a repository URL and exact commit hash. Before submitting a Store pull request, test this repository through StreamController's Custom Plugins feature.
