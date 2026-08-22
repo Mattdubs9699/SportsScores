@@ -6,8 +6,6 @@ Live sports scores on StreamController — one team per key, with the informatio
   <img src="docs/screenshots/live-score.png" alt="Live MLB score on a StreamController key" width="180">
   &nbsp;&nbsp;&nbsp;
   <img src="docs/screenshots/final-score.png" alt="Final MLB score with team logo watermark" width="180">
-  &nbsp;&nbsp;&nbsp;
-  <img src="docs/screenshots/streamcontroller-grid.png" alt="Sports Scores key inside StreamController" width="260">
 </p>
 
 <p align="center"><em>MLB examples shown. All supported sports use the same compact score-first layout.</em></p>
