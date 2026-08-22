@@ -1,0 +1,21 @@
+{
+  "version": "0.3.6",
+  "thumbnail": "store/Thumbnail.png",
+  "id": "com_mattdubs9699_SportsScores",
+  "name": "Sports Scores",
+  "github": "https://github.com/Mattdubs9699/SportsScores",
+  "descriptions": {
+    "en_US": "Follow MLB, NFL, UFL, NCAA Football, NBA, WNBA, NCAA Basketball, NCAA Baseball, NHL, MLS, UEFA Champions League, Premier League, and LALIGA teams from StreamController keys with shared league polling, local-time next-game display, team watermarks, college conference filtering, same-day game toggling, and long-press links."
+  },
+  "short-descriptions": {
+    "en_US": "Live multi-sport team scores on your deck"
+  },
+  "tags": [
+    "Utility",
+    "Sports"
+  ],
+  "minimum-app-version": "1.5.0-beta.9",
+  "app-version": "1.5.0-beta.16",
+  "description": "Multi-sport live scores with one-team-per-button readability, college conference filtering, and shared polling/cache architecture.",
+  "short-description": "Live multi-sport team scores on your deck"
+}

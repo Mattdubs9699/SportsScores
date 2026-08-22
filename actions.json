@@ -1,0 +1,39 @@
+{
+  "plugin": {
+    "description": "Displays current and next-game information for supported professional, college, and soccer competitions on StreamController keys, including conference-filtered NCAA football, basketball, and baseball.",
+    "requirements": "Internet access. MLB uses statsapi.mlb.com; other supported sports use ESPN scoreboard/team JSON feeds."
+  },
+  "actions": {
+    "LiveScore": {
+      "description": "Follows one selected team in one selected sport and shows matchup, team-first score, and game state.",
+      "settings": {
+        "sport_id": {
+          "type": "string",
+          "default": "mlb"
+        },
+        "team_by_sport": {
+          "type": "object",
+          "default": {
+            "mlb": "109"
+          }
+        },
+        "live_refresh_seconds": {
+          "type": "integer",
+          "default": 15
+        },
+        "idle_refresh_seconds": {
+          "type": "integer",
+          "default": 90
+        },
+        "conference_by_sport": {
+          "type": "object",
+          "default": {
+            "ncaaf": "all",
+            "ncaab": "all",
+            "ncaabaseball": "all"
+          }
+        }
+      }
+    }
+  }
+}

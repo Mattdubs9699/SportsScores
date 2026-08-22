@@ -1,0 +1,219 @@
+{
+  "generic": {
+    "copyright": "Mattdubs9699",
+    "original-url": "https://github.com/Mattdubs9699/SportsScores",
+    "license": "MIT",
+    "license-url": "https://opensource.org/license/mit",
+    "description": "Sports Scores plugin code and plugin-created artwork by Mattdubs9699."
+  },
+  "assets/team_logos/108.png": {
+    "copyright": "Major League Baseball and the respective MLB club",
+    "original-url": "https://www.mlbstatic.com/team-logos/",
+    "license": "Trademarked team artwork; not covered by the plugin MIT license",
+    "license-url": "https://www.mlb.com/official-information/terms-of-use",
+    "description": "MLB cap-logo artwork used as a score-key watermark."
+  },
+  "assets/team_logos/109.png": {
+    "copyright": "Major League Baseball and the respective MLB club",
+    "original-url": "https://www.mlbstatic.com/team-logos/",
+    "license": "Trademarked team artwork; not covered by the plugin MIT license",
+    "license-url": "https://www.mlb.com/official-information/terms-of-use",
+    "description": "MLB cap-logo artwork used as a score-key watermark."
+  },
+  "assets/team_logos/110.png": {
+    "copyright": "Major League Baseball and the respective MLB club",
+    "original-url": "https://www.mlbstatic.com/team-logos/",
+    "license": "Trademarked team artwork; not covered by the plugin MIT license",
+    "license-url": "https://www.mlb.com/official-information/terms-of-use",
+    "description": "MLB cap-logo artwork used as a score-key watermark."
+  },
+  "assets/team_logos/111.png": {
+    "copyright": "Major League Baseball and the respective MLB club",
+    "original-url": "https://www.mlbstatic.com/team-logos/",
+    "license": "Trademarked team artwork; not covered by the plugin MIT license",
+    "license-url": "https://www.mlb.com/official-information/terms-of-use",
+    "description": "MLB cap-logo artwork used as a score-key watermark."
+  },
+  "assets/team_logos/112.png": {
+    "copyright": "Major League Baseball and the respective MLB club",
+    "original-url": "https://www.mlbstatic.com/team-logos/",
+    "license": "Trademarked team artwork; not covered by the plugin MIT license",
+    "license-url": "https://www.mlb.com/official-information/terms-of-use",
+    "description": "MLB cap-logo artwork used as a score-key watermark."
+  },
+  "assets/team_logos/113.png": {
+    "copyright": "Major League Baseball and the respective MLB club",
+    "original-url": "https://www.mlbstatic.com/team-logos/",
+    "license": "Trademarked team artwork; not covered by the plugin MIT license",
+    "license-url": "https://www.mlb.com/official-information/terms-of-use",
+    "description": "MLB cap-logo artwork used as a score-key watermark."
+  },
+  "assets/team_logos/114.png": {
+    "copyright": "Major League Baseball and the respective MLB club",
+    "original-url": "https://www.mlbstatic.com/team-logos/",
+    "license": "Trademarked team artwork; not covered by the plugin MIT license",
+    "license-url": "https://www.mlb.com/official-information/terms-of-use",
+    "description": "MLB cap-logo artwork used as a score-key watermark."
+  },
+  "assets/team_logos/115.png": {
+    "copyright": "Major League Baseball and the respective MLB club",
+    "original-url": "https://www.mlbstatic.com/team-logos/",
+    "license": "Trademarked team artwork; not covered by the plugin MIT license",
+    "license-url": "https://www.mlb.com/official-information/terms-of-use",
+    "description": "MLB cap-logo artwork used as a score-key watermark."
+  },
+  "assets/team_logos/116.png": {
+    "copyright": "Major League Baseball and the respective MLB club",
+    "original-url": "https://www.mlbstatic.com/team-logos/",
+    "license": "Trademarked team artwork; not covered by the plugin MIT license",
+    "license-url": "https://www.mlb.com/official-information/terms-of-use",
+    "description": "MLB cap-logo artwork used as a score-key watermark."
+  },
+  "assets/team_logos/117.png": {
+    "copyright": "Major League Baseball and the respective MLB club",
+    "original-url": "https://www.mlbstatic.com/team-logos/",
+    "license": "Trademarked team artwork; not covered by the plugin MIT license",
+    "license-url": "https://www.mlb.com/official-information/terms-of-use",
+    "description": "MLB cap-logo artwork used as a score-key watermark."
+  },
+  "assets/team_logos/118.png": {
+    "copyright": "Major League Baseball and the respective MLB club",
+    "original-url": "https://www.mlbstatic.com/team-logos/",
+    "license": "Trademarked team artwork; not covered by the plugin MIT license",
+    "license-url": "https://www.mlb.com/official-information/terms-of-use",
+    "description": "MLB cap-logo artwork used as a score-key watermark."
+  },
+  "assets/team_logos/119.png": {
+    "copyright": "Major League Baseball and the respective MLB club",
+    "original-url": "https://www.mlbstatic.com/team-logos/",
+    "license": "Trademarked team artwork; not covered by the plugin MIT license",
+    "license-url": "https://www.mlb.com/official-information/terms-of-use",
+    "description": "MLB cap-logo artwork used as a score-key watermark."
+  },
+  "assets/team_logos/120.png": {
+    "copyright": "Major League Baseball and the respective MLB club",
+    "original-url": "https://www.mlbstatic.com/team-logos/",
+    "license": "Trademarked team artwork; not covered by the plugin MIT license",
+    "license-url": "https://www.mlb.com/official-information/terms-of-use",
+    "description": "MLB cap-logo artwork used as a score-key watermark."
+  },
+  "assets/team_logos/121.png": {
+    "copyright": "Major League Baseball and the respective MLB club",
+    "original-url": "https://www.mlbstatic.com/team-logos/",
+    "license": "Trademarked team artwork; not covered by the plugin MIT license",
+    "license-url": "https://www.mlb.com/official-information/terms-of-use",
+    "description": "MLB cap-logo artwork used as a score-key watermark."
+  },
+  "assets/team_logos/133.png": {
+    "copyright": "Major League Baseball and the respective MLB club",
+    "original-url": "https://www.mlbstatic.com/team-logos/",
+    "license": "Trademarked team artwork; not covered by the plugin MIT license",
+    "license-url": "https://www.mlb.com/official-information/terms-of-use",
+    "description": "MLB cap-logo artwork used as a score-key watermark."
+  },
+  "assets/team_logos/134.png": {
+    "copyright": "Major League Baseball and the respective MLB club",
+    "original-url": "https://www.mlbstatic.com/team-logos/",
+    "license": "Trademarked team artwork; not covered by the plugin MIT license",
+    "license-url": "https://www.mlb.com/official-information/terms-of-use",
+    "description": "MLB cap-logo artwork used as a score-key watermark."
+  },
+  "assets/team_logos/135.png": {
+    "copyright": "Major League Baseball and the respective MLB club",
+    "original-url": "https://www.mlbstatic.com/team-logos/",
+    "license": "Trademarked team artwork; not covered by the plugin MIT license",
+    "license-url": "https://www.mlb.com/official-information/terms-of-use",
+    "description": "MLB cap-logo artwork used as a score-key watermark."
+  },
+  "assets/team_logos/136.png": {
+    "copyright": "Major League Baseball and the respective MLB club",
+    "original-url": "https://www.mlbstatic.com/team-logos/",
+    "license": "Trademarked team artwork; not covered by the plugin MIT license",
+    "license-url": "https://www.mlb.com/official-information/terms-of-use",
+    "description": "MLB cap-logo artwork used as a score-key watermark."
+  },
+  "assets/team_logos/137.png": {
+    "copyright": "Major League Baseball and the respective MLB club",
+    "original-url": "https://www.mlbstatic.com/team-logos/",
+    "license": "Trademarked team artwork; not covered by the plugin MIT license",
+    "license-url": "https://www.mlb.com/official-information/terms-of-use",
+    "description": "MLB cap-logo artwork used as a score-key watermark."
+  },
+  "assets/team_logos/138.png": {
+    "copyright": "Major League Baseball and the respective MLB club",
+    "original-url": "https://www.mlbstatic.com/team-logos/",
+    "license": "Trademarked team artwork; not covered by the plugin MIT license",
+    "license-url": "https://www.mlb.com/official-information/terms-of-use",
+    "description": "MLB cap-logo artwork used as a score-key watermark."
+  },
+  "assets/team_logos/139.png": {
+    "copyright": "Major League Baseball and the respective MLB club",
+    "original-url": "https://www.mlbstatic.com/team-logos/",
+    "license": "Trademarked team artwork; not covered by the plugin MIT license",
+    "license-url": "https://www.mlb.com/official-information/terms-of-use",
+    "description": "MLB cap-logo artwork used as a score-key watermark."
+  },
+  "assets/team_logos/140.png": {
+    "copyright": "Major League Baseball and the respective MLB club",
+    "original-url": "https://www.mlbstatic.com/team-logos/",
+    "license": "Trademarked team artwork; not covered by the plugin MIT license",
+    "license-url": "https://www.mlb.com/official-information/terms-of-use",
+    "description": "MLB cap-logo artwork used as a score-key watermark."
+  },
+  "assets/team_logos/141.png": {
+    "copyright": "Major League Baseball and the respective MLB club",
+    "original-url": "https://www.mlbstatic.com/team-logos/",
+    "license": "Trademarked team artwork; not covered by the plugin MIT license",
+    "license-url": "https://www.mlb.com/official-information/terms-of-use",
+    "description": "MLB cap-logo artwork used as a score-key watermark."
+  },
+  "assets/team_logos/142.png": {
+    "copyright": "Major League Baseball and the respective MLB club",
+    "original-url": "https://www.mlbstatic.com/team-logos/",
+    "license": "Trademarked team artwork; not covered by the plugin MIT license",
+    "license-url": "https://www.mlb.com/official-information/terms-of-use",
+    "description": "MLB cap-logo artwork used as a score-key watermark."
+  },
+  "assets/team_logos/143.png": {
+    "copyright": "Major League Baseball and the respective MLB club",
+    "original-url": "https://www.mlbstatic.com/team-logos/",
+    "license": "Trademarked team artwork; not covered by the plugin MIT license",
+    "license-url": "https://www.mlb.com/official-information/terms-of-use",
+    "description": "MLB cap-logo artwork used as a score-key watermark."
+  },
+  "assets/team_logos/144.png": {
+    "copyright": "Major League Baseball and the respective MLB club",
+    "original-url": "https://www.mlbstatic.com/team-logos/",
+    "license": "Trademarked team artwork; not covered by the plugin MIT license",
+    "license-url": "https://www.mlb.com/official-information/terms-of-use",
+    "description": "MLB cap-logo artwork used as a score-key watermark."
+  },
+  "assets/team_logos/145.png": {
+    "copyright": "Major League Baseball and the respective MLB club",
+    "original-url": "https://www.mlbstatic.com/team-logos/",
+    "license": "Trademarked team artwork; not covered by the plugin MIT license",
+    "license-url": "https://www.mlb.com/official-information/terms-of-use",
+    "description": "MLB cap-logo artwork used as a score-key watermark."
+  },
+  "assets/team_logos/146.png": {
+    "copyright": "Major League Baseball and the respective MLB club",
+    "original-url": "https://www.mlbstatic.com/team-logos/",
+    "license": "Trademarked team artwork; not covered by the plugin MIT license",
+    "license-url": "https://www.mlb.com/official-information/terms-of-use",
+    "description": "MLB cap-logo artwork used as a score-key watermark."
+  },
+  "assets/team_logos/147.png": {
+    "copyright": "Major League Baseball and the respective MLB club",
+    "original-url": "https://www.mlbstatic.com/team-logos/",
+    "license": "Trademarked team artwork; not covered by the plugin MIT license",
+    "license-url": "https://www.mlb.com/official-information/terms-of-use",
+    "description": "MLB cap-logo artwork used as a score-key watermark."
+  },
+  "assets/team_logos/158.png": {
+    "copyright": "Major League Baseball and the respective MLB club",
+    "original-url": "https://www.mlbstatic.com/team-logos/",
+    "license": "Trademarked team artwork; not covered by the plugin MIT license",
+    "license-url": "https://www.mlb.com/official-information/terms-of-use",
+    "description": "MLB cap-logo artwork used as a score-key watermark."
+  }
+}
