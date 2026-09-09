@@ -25,7 +25,7 @@ API_BASES = (
 )
 API_BASE = API_BASES[0]
 CORE_API_BASE = "https://sports.core.api.espn.com/v2/sports"
-USER_AGENT = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 SportsScores/0.3.6"
+USER_AGENT = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 SportsScores/0.3.7"
 
 _TEAM_CACHE: dict[str, tuple[TeamInfo, ...]] = {}
 _TEAM_CACHE_AT: dict[str, float] = {}
@@ -721,6 +721,15 @@ def _snapshot_for_event(sport_id: str, team_key: str, event: dict[str, Any], gam
 
     score_selected = selected_comp.get("score")
     score_opponent = opponent_comp.get("score")
+
+    home_away = str(selected_comp.get("homeAway") or "").lower()
+    if home_away == "home":
+        is_home = True
+    elif home_away == "away":
+        is_home = False
+    else:
+        is_home = None
+
     event_id = str(event.get("id") or "") or None
     return SportSnapshot(
         sport_id=sport_id,
@@ -731,6 +740,7 @@ def _snapshot_for_event(sport_id: str, team_key: str, event: dict[str, Any], gam
         opponent_score=score_opponent if score_opponent not in (None, "") else None,
         phase=phase,
         detail=str((status.get("type") or {}).get("detail") or (status.get("type") or {}).get("description") or phase),
+        is_home=is_home,
         status_text=status_text,
         start_time=_format_time(str(event.get("date") or ""), local_tz),
         start_date=_format_date(str(event.get("date") or ""), local_tz),

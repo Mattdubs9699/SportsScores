@@ -23,6 +23,7 @@ class SportSnapshot:
     opponent_score: int | str | None
     phase: str  # live, preview, final, delayed, postponed, no_game, offseason, error
     detail: str
+    is_home: bool | None = None
     status_text: str | None = None
     start_time: str | None = None
     start_date: str | None = None

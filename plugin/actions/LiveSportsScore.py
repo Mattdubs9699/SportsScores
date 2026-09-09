@@ -686,13 +686,32 @@ class LiveSportsScore(ActionCore):
             return s.selected_abbr, f"{s.sport_id.upper()} ERR", "RETRYING"
 
         opponent = s.opponent_abbr or "???"
-        matchup = f"{s.selected_abbr} vs {opponent}"
+
+        if s.is_home is True:
+            left_abbr = opponent
+            right_abbr = s.selected_abbr
+            left_score = s.opponent_score
+            right_score = s.selected_score
+        elif s.is_home is False:
+            left_abbr = s.selected_abbr
+            right_abbr = opponent
+            left_score = s.selected_score
+            right_score = s.opponent_score
+        else:
+            # Fall back to the legacy selected-team-first order if the
+            # provider does not supply home/away information.
+            left_abbr = s.selected_abbr
+            right_abbr = opponent
+            left_score = s.selected_score
+            right_score = s.opponent_score
+
+        matchup = f"{left_abbr} vs {right_abbr}"
         tag = f"G{s.game_number}" if s.game_count > 1 and s.game_number is not None else ""
         if s.phase == "preview":
             return matchup, s.start_time or "SCHEDULED", f"{tag} {s.start_date or ''}".strip()
         if s.phase == "postponed":
             return matchup, "POSTPONED", tag
-        score = f"{self._score(s.selected_score)} - {self._score(s.opponent_score)}"
+        score = f"{self._score(left_score)} - {self._score(right_score)}"
         if s.phase == "final":
             return matchup, score, f"{tag} {s.status_text or 'FINAL'}".strip()
         if s.phase == "delayed":
@@ -817,7 +836,7 @@ class LiveSportsScore(ActionCore):
         def worker():
             try:
                 request=Request(team.logo_url, headers={
-                    "User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 SportsScores/0.3.6",
+                    "User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 SportsScores/0.3.7",
                     "Accept":"image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8",
                     "Referer":"https://www.espn.com/",
                 })

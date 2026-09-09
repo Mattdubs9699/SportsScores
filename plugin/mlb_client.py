@@ -550,7 +550,7 @@ def _fetch_schedule_payload(selected_team_id: int, today: date | None = None, ti
     request = Request(
         f"{API_BASE}/schedule?{params}",
         headers={
-            "User-Agent": "StreamController-SportsScores/0.3.6 (+StreamController plugin)",
+            "User-Agent": "StreamController-SportsScores/0.3.7 (+StreamController plugin)",
             "Accept": "application/json",
         },
     )
@@ -577,7 +577,7 @@ def _fetch_league_schedule_payload(today: date | None = None, timeout: float = 8
     request = Request(
         f"{API_BASE}/schedule?{params}",
         headers={
-            "User-Agent": "StreamController-SportsScores/0.3.6 (+StreamController plugin)",
+            "User-Agent": "StreamController-SportsScores/0.3.7 (+StreamController plugin)",
             "Accept": "application/json",
         },
     )

@@ -39,6 +39,6 @@ class SportsScoresPlugin(PluginBase):
         self.register(
             plugin_name="Sports Scores",
             github_repo="https://github.com/Mattdubs9699/SportsScores",
-            plugin_version="0.3.6",
+            plugin_version="0.3.7",
             app_version="1.5.0-beta.16",
         )

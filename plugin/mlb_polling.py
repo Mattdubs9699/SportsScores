@@ -46,6 +46,7 @@ def _normalize(snapshot: ScoreSnapshot) -> SportSnapshot:
         opponent_score=snapshot.opponent_score,
         phase=snapshot.phase,
         detail=snapshot.detail,
+        is_home=snapshot.is_home,
         status_text=status_text,
         start_time=snapshot.start_time,
         start_date=snapshot.start_date,

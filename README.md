@@ -135,8 +135,8 @@ Team catalogs for competitions with changing membership — especially soccer an
 Download the latest release ZIP, then run:
 
 ```bash
-unzip StreamController-SportsScores-v0.3.6.zip
-cd StreamController-SportsScores-v0.3.6
+unzip StreamController-SportsScores-v0.3.7.zip
+cd StreamController-SportsScores-v0.3.7
 ./install.sh
 ```
 
