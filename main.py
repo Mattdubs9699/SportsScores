@@ -15,7 +15,7 @@ class SportsScoresPlugin(PluginBase):
     """Sports Scores plugin entry point."""
     def __init__(self):
         super().__init__()
-        icon_path = os.path.join(self.PATH, "assets", "mlb_scores.png")
+        icon_path = os.path.join(self.PATH, "assets", "sports-scores-symbolic.svg")
         icon = Gtk.Image.new_from_file(icon_path)
         self.live_score_holder = ActionHolder(
             plugin_base=self,
@@ -39,6 +39,6 @@ class SportsScoresPlugin(PluginBase):
         self.register(
             plugin_name="Sports Scores",
             github_repo="https://github.com/Mattdubs9699/SportsScores",
-            plugin_version="0.3.7",
+            plugin_version="0.3.8",
             app_version="1.5.0-beta.16",
         )

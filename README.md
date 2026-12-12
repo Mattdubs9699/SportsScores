@@ -126,8 +126,8 @@ Team catalogs for competitions with changing membership — especially soccer an
 
 ### Requirements
 
-- StreamController
-- Linux / Flatpak installation of StreamController
+- StreamController (Flatpak), or [Ballista](https://github.com/oparada1988/Ballista) via its StreamController compatibility bridge
+- Linux
 - Internet access for scores, schedules, team catalogs, and non-MLB logos
 
 ### Install from a release ZIP
@@ -135,12 +135,14 @@ Team catalogs for competitions with changing membership — especially soccer an
 Download the latest release ZIP, then run:
 
 ```bash
-unzip StreamController-SportsScores-v0.3.7.zip
-cd StreamController-SportsScores-v0.3.7
+unzip StreamController-SportsScores-v0.3.8.zip
+cd StreamController-SportsScores-v0.3.8
 ./install.sh
 ```
 
 Fully restart StreamController afterward.
+
+For Ballista, copy or link the plugin folder to `~/.local/share/ballista/plugins/com_mattdubs9699_SportsScores` and restart Ballista.
 
 Then add:
 

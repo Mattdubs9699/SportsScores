@@ -836,7 +836,7 @@ class LiveSportsScore(ActionCore):
         def worker():
             try:
                 request=Request(team.logo_url, headers={
-                    "User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 SportsScores/0.3.7",
+                    "User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 SportsScores/0.3.8",
                     "Accept":"image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8",
                     "Referer":"https://www.espn.com/",
                 })
@@ -919,13 +919,36 @@ class LiveSportsScore(ActionCore):
     @staticmethod
     def _score(value): return "-" if value is None else str(value)
 
-    @staticmethod
-    def _font_path(bold=False):
-        candidates=[
-            "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf" if bold else "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
-            "/usr/share/fonts/dejavu/DejaVuSans-Bold.ttf" if bold else "/usr/share/fonts/dejavu/DejaVuSans.ttf",
+    _font_path_cache: dict = {}
+
+    @classmethod
+    def _font_path(cls,bold=False):
+        # StreamController's Flatpak runtime ships DejaVu, but a native host
+        # (e.g. Ballista) may not, so also try other common sans fonts and
+        # fontconfig before giving up.
+        if bold in cls._font_path_cache:
+            return cls._font_path_cache[bold]
+        suffix="-Bold" if bold else ""
+        candidates=[]
+        for directory in ("/usr/share/fonts/truetype/dejavu","/usr/share/fonts/dejavu","/usr/share/fonts/TTF"):
+            candidates.append(f"{directory}/DejaVuSans{suffix}.ttf")
+        candidates += [
+            f"/usr/share/fonts/noto/NotoSans-{'Bold' if bold else 'Regular'}.ttf",
+            f"/usr/share/fonts/truetype/noto/NotoSans-{'Bold' if bold else 'Regular'}.ttf",
+            f"/usr/share/fonts/liberation/LiberationSans-{'Bold' if bold else 'Regular'}.ttf",
+            f"/usr/share/fonts/truetype/liberation/LiberationSans-{'Bold' if bold else 'Regular'}.ttf",
         ]
-        return next((path for path in candidates if os.path.exists(path)),"")
+        path=next((p for p in candidates if os.path.exists(p)),"")
+        if not path:
+            try:
+                import subprocess
+                out=subprocess.run(["fc-match","-f","%{file}",f"DejaVu Sans:{'bold' if bold else 'regular'}"],
+                                   capture_output=True,text=True,timeout=3).stdout.strip()
+                if out and os.path.exists(out): path=out
+            except Exception:
+                pass
+        cls._font_path_cache[bold]=path
+        return path
 
     @classmethod
     def _load_font(cls,size,bold=False):
@@ -933,7 +956,11 @@ class LiveSportsScore(ActionCore):
         if path:
             try: return ImageFont.truetype(path,size=int(size))
             except OSError: pass
-        return ImageFont.load_default()
+        try:
+            # Pillow >= 10.1: a scalable default font that honours the size
+            return ImageFont.load_default(size=int(size))
+        except TypeError:
+            return ImageFont.load_default()
 
     def _fit_font(self,draw,text,requested_size,max_width,stroke_width=0):
         size=max(8,int(requested_size))
