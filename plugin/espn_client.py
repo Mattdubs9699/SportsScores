@@ -25,7 +25,7 @@ API_BASES = (
 )
 API_BASE = API_BASES[0]
 CORE_API_BASE = "https://sports.core.api.espn.com/v2/sports"
-USER_AGENT = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 SportsScores/0.3.7"
+USER_AGENT = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 SportsScores/0.3.8"
 
 _TEAM_CACHE: dict[str, tuple[TeamInfo, ...]] = {}
 _TEAM_CACHE_AT: dict[str, float] = {}
